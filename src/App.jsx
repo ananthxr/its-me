@@ -18,6 +18,7 @@ import {
   Play,
   Youtube,
 } from 'lucide-react'
+import Interactive3DBackground from './components/Interactive3DBackground'
 
 const stats = [
   { value: '11+', label: 'AR projects delivered for global clients' },
@@ -226,7 +227,8 @@ const reviewImages = [
 function App() {
   return (
     <div className="min-h-screen text-foreground">
-      <header className="px-6 pt-8">
+      <Interactive3DBackground />
+      <header className="px-4 pt-6 sm:px-6 md:pt-8">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <span className="text-lg font-semibold tracking-tight">
@@ -265,21 +267,21 @@ function App() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-6xl px-6 pb-24">
-        <section className="pt-12">
+      <main className="mx-auto max-w-6xl px-4 pb-20 sm:px-6 sm:pb-24">
+        <section className="pt-10 sm:pt-12">
           <div
-            className="hero-frame surface reveal rounded-[32px] p-8 md:p-12"
+            className="hero-frame surface reveal rounded-[28px] p-6 sm:p-8 md:rounded-[32px] md:p-12"
             style={{ '--delay': '0ms' }}
           >
-            <div className="grid gap-10 md:grid-cols-[1.3fr_0.7fr]">
+            <div className="grid gap-8 md:grid-cols-[1.3fr_0.7fr]">
               <div className="space-y-6">
                 <div className="space-y-3">
                   <p className="eyebrow">Curiosity Engineer</p>
-                  <h1 className="text-4xl font-semibold md:text-6xl">
+                  <h1 className="text-3xl font-semibold sm:text-4xl md:text-6xl">
                     Designing digital twins, AR systems, and industrial IoT
                     experiences.
                   </h1>
-                  <p className="max-w-xl text-base text-muted-foreground md:text-lg">
+                  <p className="max-w-xl text-sm text-muted-foreground sm:text-base md:text-lg">
                     I build high-fidelity digital replicas and immersive
                     augmented reality workflows for industrial teams. My work
                     blends embedded hardware, real-time data, and cinematic
@@ -289,14 +291,14 @@ function App() {
                     Available for new client orders on Upwork and Fiverr.
                   </p>
                 </div>
-                <div className="flex flex-wrap gap-3">
-                  <Button asChild>
+                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <Button asChild className="w-full sm:w-auto">
                     <a href="#contact">
                       Start a project
                       <ArrowUpRight className="h-4 w-4" />
                     </a>
                   </Button>
-                  <Button asChild variant="outline">
+                  <Button asChild variant="outline" className="w-full sm:w-auto">
                     <a
                       href="https://www.upwork.com/freelancers/~01cb8d92be5080d706?mp_source=share"
                       target="_blank"
@@ -305,7 +307,7 @@ function App() {
                       Request Upwork link
                     </a>
                   </Button>
-                  <Button asChild variant="outline">
+                  <Button asChild variant="outline" className="w-full sm:w-auto">
                     <a
                       href="https://www.fiverr.com/s/7Y8QAbk"
                       target="_blank"
@@ -315,8 +317,8 @@ function App() {
                     </a>
                   </Button>
                 </div>
-                <div className="flex flex-wrap gap-3">
-                  <Button asChild variant="ghost">
+                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <Button asChild variant="ghost" className="w-full sm:w-auto">
                     <a
                       href="https://youtu.be/8L4MY-P2a8M"
                       target="_blank"
@@ -326,7 +328,7 @@ function App() {
                       Watch highlight
                     </a>
                   </Button>
-                  <Button asChild variant="outline">
+                  <Button asChild variant="outline" className="w-full sm:w-auto">
                     <a
                       href="https://www.youtube.com/@ananthsundarraj924"
                       target="_blank"
@@ -380,7 +382,7 @@ function App() {
           </div>
         </section>
 
-        <section className="pt-16">
+        <section className="pt-12 sm:pt-16">
           <div className="grid gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-center">
             <div
               className="video-frame reveal rounded-[28px]"
@@ -396,7 +398,7 @@ function App() {
             </div>
             <div className="reveal space-y-4" style={{ '--delay': '240ms' }}>
               <Badge variant="outline">Highlight reel</Badge>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 Real-time data. Physical systems. Immersive visualization.
               </h2>
               <p className="text-base text-muted-foreground">
@@ -418,11 +420,11 @@ function App() {
           </div>
         </section>
 
-        <section className="pt-14">
+        <section className="pt-12 sm:pt-14">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">More demos</p>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 Additional YouTube highlights
               </h2>
             </div>
@@ -453,7 +455,7 @@ function App() {
                     </div>
                   </div>
                 </div>
-                <div className="p-5 text-sm text-muted-foreground">
+                <div className="p-4 text-sm text-muted-foreground sm:p-5">
                   {video.title}
                 </div>
               </a>
@@ -461,8 +463,8 @@ function App() {
           </div>
         </section>
 
-        <section className="pt-12">
-          <div className="marquee surface rounded-full px-6 py-3">
+        <section className="pt-10 sm:pt-12">
+          <div className="marquee surface rounded-full px-4 py-3 sm:px-6">
             <div className="marquee-track">
               <span className="marquee-item">
                 Digital Twin / AR Prototypes / IoT Systems / Unity Simulation /
@@ -476,11 +478,11 @@ function App() {
           </div>
         </section>
 
-        <section id="services" className="pt-20">
+        <section id="services" className="pt-14 sm:pt-16 md:pt-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">Services</p>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 Built for client delivery
               </h2>
             </div>
@@ -507,11 +509,11 @@ function App() {
           </div>
         </section>
 
-        <section id="process" className="pt-20">
+        <section id="process" className="pt-14 sm:pt-16 md:pt-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">Process</p>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 A clean delivery flow
               </h2>
             </div>
@@ -524,7 +526,7 @@ function App() {
             {processSteps.map((step, index) => (
               <div
                 key={step.title}
-                className="flow-card surface motion-card reveal rounded-2xl p-6"
+                className="flow-card surface motion-card reveal rounded-2xl p-5 sm:p-6"
                 style={{ '--delay': `${index * 150}ms` }}
               >
                 <div className="flex items-center gap-3 text-xs uppercase tracking-[0.3em] text-muted-foreground">
@@ -540,11 +542,11 @@ function App() {
           </div>
         </section>
 
-        <section id="projects" className="pt-20">
+        <section id="projects" className="pt-14 sm:pt-16 md:pt-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">Client work</p>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 Selected deployments
               </h2>
             </div>
@@ -571,11 +573,11 @@ function App() {
           </div>
         </section>
 
-        <section id="reviews" className="pt-20">
+        <section id="reviews" className="pt-14 sm:pt-16 md:pt-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">Testimonials</p>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 Client reviews
               </h2>
             </div>
@@ -618,11 +620,11 @@ function App() {
           </div>
         </section>
 
-        <section id="work" className="pt-20">
+        <section id="work" className="pt-14 sm:pt-16 md:pt-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">Work</p>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 Experience
               </h2>
             </div>
@@ -632,7 +634,7 @@ function App() {
             </p>
           </div>
           <Card className="surface mt-6">
-            <CardContent className="p-6">
+            <CardContent className="p-5 sm:p-6">
               <Accordion type="single" collapsible defaultValue="item-0">
                 {experiences.map((role, index) => (
                   <AccordionItem
@@ -661,11 +663,11 @@ function App() {
           </Card>
         </section>
 
-        <section className="pt-20">
+        <section className="pt-14 sm:pt-16 md:pt-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">Capabilities</p>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 Skills and tools
               </h2>
             </div>
@@ -696,11 +698,11 @@ function App() {
           </div>
         </section>
 
-        <section className="pt-20">
+        <section className="pt-14 sm:pt-16 md:pt-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">Recognition</p>
-              <h2 className="text-3xl font-semibold md:text-4xl">
+              <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                 Awards and achievements
               </h2>
             </div>
@@ -710,7 +712,7 @@ function App() {
             </p>
           </div>
           <Card className="surface mt-6">
-            <CardContent className="p-6">
+            <CardContent className="p-5 sm:p-6">
               <ul className="space-y-3 text-sm text-muted-foreground">
                 {awards.map((award) => (
                   <li key={award}>- {award}</li>
@@ -720,7 +722,7 @@ function App() {
           </Card>
         </section>
 
-        <section className="pt-20">
+        <section className="pt-14 sm:pt-16 md:pt-20">
           <div className="grid gap-6 md:grid-cols-2">
             <Card className="surface">
               <CardHeader>
@@ -745,12 +747,12 @@ function App() {
           </div>
         </section>
 
-        <section id="contact" className="pt-20">
+        <section id="contact" className="pt-14 sm:pt-16 md:pt-20">
           <Card className="surface">
-            <CardContent className="grid gap-6 p-8 md:grid-cols-[1.2fr_0.8fr] md:items-center">
+            <CardContent className="grid gap-6 p-6 sm:p-8 md:grid-cols-[1.2fr_0.8fr] md:items-center">
               <div className="space-y-4">
                 <Badge variant="outline">Contact</Badge>
-                <h2 className="text-3xl font-semibold md:text-4xl">
+                <h2 className="text-2xl font-semibold sm:text-3xl md:text-4xl">
                   Ready to place an order?
                 </h2>
                 <p className="text-sm text-muted-foreground">
@@ -758,11 +760,11 @@ function App() {
                   directly for a quick scope call. Upwork and Fiverr links are
                   shared on request.
                 </p>
-                <div className="flex flex-wrap gap-3">
-                  <Button asChild>
+                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <Button asChild className="w-full sm:w-auto">
                     <a href="mailto:ananthxr@gmail.com">Start with email</a>
                   </Button>
-                  <Button asChild variant="outline">
+                  <Button asChild variant="outline" className="w-full sm:w-auto">
                     <a
                       href="https://www.upwork.com/freelancers/~01cb8d92be5080d706?mp_source=share"
                       target="_blank"
@@ -771,7 +773,7 @@ function App() {
                       Request Upwork link
                     </a>
                   </Button>
-                  <Button asChild variant="outline">
+                  <Button asChild variant="outline" className="w-full sm:w-auto">
                     <a
                       href="https://www.fiverr.com/s/7Y8QAbk"
                       target="_blank"
@@ -799,6 +801,7 @@ function App() {
                     href="https://www.youtube.com/@ananthsundarraj924"
                     target="_blank"
                     rel="noreferrer"
+                    className="break-all"
                   >
                     youtube.com/@ananthsundarraj924
                   </a>
@@ -809,6 +812,7 @@ function App() {
                     href="https://www.linkedin.com/in/ananth-sundarraj-14b550297"
                     target="_blank"
                     rel="noreferrer"
+                    className="break-all"
                   >
                     linkedin.com/in/ananth-sundarraj-14b550297
                   </a>
@@ -819,6 +823,7 @@ function App() {
                     href="https://github.com/ananthxr"
                     target="_blank"
                     rel="noreferrer"
+                    className="break-all"
                   >
                     github.com/ananthxr
                   </a>

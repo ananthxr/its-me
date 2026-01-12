@@ -42,6 +42,7 @@
     min-height: 100vh;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
     background-image:
       radial-gradient(circle at 20% 10%, rgba(0, 0, 0, 0.08), transparent 45%),
       radial-gradient(circle at 85% 15%, rgba(0, 0, 0, 0.05), transparent 35%),
@@ -67,6 +68,10 @@
   #root {
     position: relative;
     z-index: 1;
+  }
+
+  canvas {
+    display: block;
   }
 
   h1,
@@ -310,6 +315,56 @@
   border: 1px solid rgba(255, 255, 255, 0.6);
   opacity: 0.4;
   pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .gloss-ring {
+    width: 160px;
+    height: 160px;
+    top: 12px;
+    left: 0;
+  }
+
+  .orb-one {
+    width: 120px;
+    height: 120px;
+    top: -30px;
+    right: -40px;
+  }
+
+  .orb-two {
+    width: 90px;
+    height: 90px;
+    bottom: -30px;
+    left: -30px;
+  }
+
+  .orb-three {
+    width: 60px;
+    height: 60px;
+  }
+
+  .gloss-chip {
+    font-size: 0.55rem;
+    letter-spacing: 0.18em;
+  }
+
+  .marquee-item {
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .glossy-reactor::after,
+  .orb-one,
+  .orb-two,
+  .orb-three,
+  .gloss-ring,
+  .marquee-track {
+    animation: none !important;
+  }
 }
 
 .motion-card {
